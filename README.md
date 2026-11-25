@@ -9,11 +9,11 @@ I like building things end to end, from bare-metal C on hardware to full web app
 
 | Project | What it is | Tech |
 |---|---|---|
-| [**Plan & Pump**](https://github.com/AliceRedlips/plan-and-pump) | Workout planner web app with login, exercise search and progress history. [Live demo](https://planpump.web.app) | React, MobX, Firebase, REST API |
-| [**CodaTrail**](https://github.com/AliceRedlips/codatrail) | Educational programming game on a Raspberry Pi with physical command tiles, synced to a web app | Python, Pygame, Raspberry Pi, Vue, Firebase |
-| [**FPGA Image Filters**](https://github.com/AliceRedlips/fpga-image-filters) | Convolution image filters running bare-metal on a RISC-V FPGA board | C, RISC-V, embedded |
-| [**taxi-mas**](https://github.com/AliceRedlips/taxi-mas) | Multi-agent simulation of a taxi system | Python, Mesa |
-| [**canvas-extension**](https://github.com/AliceRedlips/canvas-extension) | Tool for searching course PDFs locally | Next.js, TypeScript, Prisma |
+| [**Plan & Pump**](https://github.com/alexander-tashkinov/plan-and-pump) | Workout planner web app with login, exercise search and progress history. [Live demo](https://planpump.web.app) | React, MobX, Firebase, REST API |
+| [**CodaTrail**](https://github.com/alexander-tashkinov/codatrail) | Educational programming game on a Raspberry Pi with physical command tiles, synced to a web app | Python, Pygame, Raspberry Pi, Vue, Firebase |
+| [**FPGA Image Filters**](https://github.com/alexander-tashkinov/fpga-image-filters) | Convolution image filters running bare-metal on a RISC-V FPGA board | C, RISC-V, embedded |
+| [**taxi-mas**](https://github.com/alexander-tashkinov/taxi-mas) | Multi-agent simulation of a taxi system | Python, Mesa |
+| [**canvas-extension**](https://github.com/alexander-tashkinov/canvas-extension) | Tool for searching course PDFs locally | Next.js, TypeScript, Prisma |
 
 ## Tech I work with
 
